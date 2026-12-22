@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./highway.css";
 import { brand } from "../content";
 import { Header, Footer } from "../components/site";
 

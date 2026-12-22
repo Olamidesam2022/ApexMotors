@@ -1,5 +1,5 @@
-import HomePage from "../components/home";
+import HighwayHome from "../components/highway-home";
 
 export default function Page() {
-  return <HomePage />;
+  return <HighwayHome />;
 }
